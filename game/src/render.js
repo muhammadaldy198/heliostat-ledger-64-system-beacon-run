@@ -153,7 +153,8 @@ function drawChart(state, ctx) {
   }
   const cp = chartPoint(current);
   shipIcon(ctx, cp.x, cp.y - 26, -0.5, 0.95, 0);
-  text(ctx, 'YOU · Ledger Runner', cp.x + 36, cp.y - 48, 13, C.brass, 700);
+  panel(ctx, cp.x + 48, cp.y - 66, 158, 26, '#0a1a2e');
+  text(ctx, 'YOU · Ledger Runner', cp.x + 58, cp.y - 48, 13, C.brass, 700);
   text(ctx, '64 systems · 12 sectors · click a star to plot a route',
     CHART.x + 16, CHART.y + CHART.h - 14, 14, C.muted, 700);
   ctx.restore();
