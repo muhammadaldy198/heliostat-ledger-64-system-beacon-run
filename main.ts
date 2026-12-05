@@ -20,6 +20,11 @@ import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
+// Heliostat Ledger hands itself in from here: the game folder and its four
+// screenshots travel together, and the dossier is written beside them so the
+// judge reads exactly the expedition the player would open in a browser.
+// Sixty-four systems, twelve dark beacons, ninety days — the ledger balances
+// only if every beacon answers before the clock runs out.
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(out, { recursive: true });
