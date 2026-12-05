@@ -443,7 +443,7 @@ if (shot) {
     const worldDef = state.world.systems[state.current].worlds[1];
     worldDef.sites.forEach((site) => { site.revealed = true; });
     land(worldDef);
-    state.surface.rover.x = 600; state.surface.rover.y = 432;
+    state.surface.rover.x = 655; state.surface.rover.y = 412;
     state.surface.rover.angle = -0.35;
   }
 }
